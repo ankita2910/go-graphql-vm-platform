@@ -1,0 +1,22 @@
+type VM {
+  id: ID!
+  name: String!
+  status: String!
+  snapshots: [Snapshot!]!
+}
+
+type Snapshot {
+  id: ID!
+  size: Int!
+  volume: Volume
+}
+
+type Volume {
+  id: ID!
+  size: Int!
+  type: String!
+}
+
+type Query {
+  vms: [VM!]!
+}
